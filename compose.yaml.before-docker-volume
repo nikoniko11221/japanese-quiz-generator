@@ -1,0 +1,9 @@
+services:
+  japanese-quiz:
+    build: .
+    container_name: japanese-quiz-generator
+    ports:
+      - "127.0.0.1:8502:8501"
+    volumes:
+      - "${DATA_DIR:-./data}:/app/data"
+    restart: unless-stopped

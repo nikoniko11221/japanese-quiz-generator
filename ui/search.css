@@ -1,0 +1,7 @@
+/* 仅替换两个搜索框的回车提示，沿用 Streamlit 的显示时机和定位。 */
+:is(.st-key-paper_search, .st-key-word_query) [data-testid="InputInstructions"] > span:first-child {
+    display: none;
+}
+:is(.st-key-paper_search, .st-key-word_query) [data-testid="InputInstructions"]::after {
+    content: "按回车键搜索";
+}
